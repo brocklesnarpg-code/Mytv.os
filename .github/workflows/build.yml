@@ -27,11 +27,13 @@ jobs:
           java-version: '17'
 
       - name: Generate Gradle wrapper
-        working-directory: MyTVHome
         run: |
-          if [ ! -f gradlew ]; then
+          if [ ! -f MyTVHome/gradlew ]; then
+            mkdir -p /tmp/wrapper-gen
+            cd /tmp/wrapper-gen
             gradle wrapper --gradle-version 8.4
-            chmod +x gradlew
+            cp -r gradlew gradlew.bat gradle "$GITHUB_WORKSPACE/MyTVHome/"
+            chmod +x "$GITHUB_WORKSPACE/MyTVHome/gradlew"
           fi
 
       - name: Build debug APK
