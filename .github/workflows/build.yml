@@ -31,6 +31,7 @@ jobs:
           if [ ! -f MyTVHome/gradlew ]; then
             mkdir -p /tmp/wrapper-gen
             cd /tmp/wrapper-gen
+            touch settings.gradle
             gradle wrapper --gradle-version 8.4
             cp -r gradlew gradlew.bat gradle "$GITHUB_WORKSPACE/MyTVHome/"
             chmod +x "$GITHUB_WORKSPACE/MyTVHome/gradlew"
