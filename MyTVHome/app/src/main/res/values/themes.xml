@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.MyTVHome.Night" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_night</item>
+        <item name="android:colorBackground">@color/night_bg_bottom</item>
+    </style>
+
+    <style name="Theme.MyTVHome.Classic" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_classic</item>
+        <item name="android:colorBackground">@color/classic_bg</item>
+    </style>
+</resources>

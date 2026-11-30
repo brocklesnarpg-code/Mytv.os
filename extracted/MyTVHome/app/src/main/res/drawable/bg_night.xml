@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/night_bg_top"
+                android:endColor="@color/night_bg_bottom"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item android:gravity="top|left" android:left="-120dp" android:top="-140dp">
+        <shape android:shape="oval">
+            <size android:width="420dp" android:height="420dp" />
+            <solid android:color="@color/night_glow_a" />
+        </shape>
+    </item>
+    <item android:gravity="bottom|right" android:right="-160dp" android:bottom="-160dp">
+        <shape android:shape="oval">
+            <size android:width="480dp" android:height="480dp" />
+            <solid android:color="@color/night_glow_b" />
+        </shape>
+    </item>
+</layer-list>

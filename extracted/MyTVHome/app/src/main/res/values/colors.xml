@@ -1,0 +1,20 @@
+<resources>
+    <!-- Night mode: cinematic dark + glass -->
+    <color name="night_bg_top">#120B22</color>
+    <color name="night_bg_bottom">#060814</color>
+    <color name="night_glow_a">#227C9CFF</color>
+    <color name="night_glow_b">#22FF7CE5</color>
+    <color name="glass_fill">#2EFFFFFF</color>
+    <color name="glass_fill_focused">#50FFFFFF</color>
+    <color name="glass_stroke">#50FFFFFF</color>
+    <color name="accent">#7C9CFF</color>
+
+    <!-- Classic mode: flat minimal dark -->
+    <color name="classic_bg">#121212</color>
+    <color name="classic_card">#1E1E1E</color>
+    <color name="classic_card_focused">#2A2A2A</color>
+
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#AAFFFFFF</color>
+    <color name="overlay_sleep">#DD000000</color>
+</resources>
