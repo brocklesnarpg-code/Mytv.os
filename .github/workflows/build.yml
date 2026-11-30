@@ -20,6 +20,14 @@ jobs:
             exit 1
           fi
 
+      - name: Add gradle.properties
+        run: |
+          cat > MyTVHome/gradle.properties << 'PROPEOF'
+          android.useAndroidX=true
+          android.enableJetifier=false
+          org.gradle.jvmargs=-Xmx2048m
+          PROPEOF
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
